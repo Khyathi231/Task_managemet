@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.add{
+    height: 90vh;
+    width: 100vw;
+    /* background-color: yellow; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & .main{
+        height: 40vh;
+        width: 37vw;
+        border: 2px solid black;
+        border-radius: 45px;
+        display: grid;
+        align-items: center;
+        justify-content: center;
+        background-color: chocolate;
+
+        & h1{
+            margin-left: 35px;
+            font-size: xx-large;
+            font-style: oblique;
+            text-decoration: underline solid white;
+        }
+
+        & form{
+
+            & label{
+                font-size: larger;
+            }
+
+            & input{
+                border: none;
+                background-color: black;
+                color: white;
+                height: 25px;
+                width: 200px;
+                border-radius: 25px;
+                text-align: center;
+            }
+
+            & button{
+                height: 30px;
+                width: 100px;
+                font-size: larger;
+                margin-left: 110px;
+                background-color: black;
+                color: white;
+                border-radius: 40px;
+                border-bottom: 20px;
+            
+            }
+        }
+
+    }
+}

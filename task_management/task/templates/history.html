@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% block content%}
+<section class="home">
+    <div class="main">
+
+    <h1>Here is Your History</h1>
+
+    {% for i in k %}
+        <article class="content">
+        <p> {{i.name}}</p>
+        <p> {{i.desc}}</p>
+        <p> {{i.deadline}}</p>
+        <button><a href="{% url 'restore' i.id %}">restore</a></button>
+        <button><a href="{% url 'history_delete' i.id %}">Delete</a></button>
+        </article>
+        <br>
+    {% endfor %}
+
+    <a href="{% url 'restore_all' %}">Restore All</a>
+    <a href="{% url 'delete_all' %}">Delete All</a>
+
+    </div>
+    
+</section>
+
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<section class="add">
+    <div class="main">
+        <h1>Add Your Task Here</h1>
+        <form action="" method="post">
+            {% csrf_token %}
+            <label for="">Task name :</label>
+            <input type="text" name="title" placeholder="Enter you task name here" required>
+            <br>
+            <br>
+            <label>Task description :</label>
+            <input type="text" name="desc" placeholder="Enter your task description here" required>
+            <br><br>
+            <label>Task Deadline :</label>
+            <input type="date" name="deadline" placeholder="Enter your Task deadline here" required>
+            <br><br>
+            <button>Add</button>
+        </form>
+    </div>
+</section>
+
+{% endblock %}
